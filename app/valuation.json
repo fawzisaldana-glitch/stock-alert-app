@@ -1,17 +1,17 @@
 {
-  "updated": 1797962149.0567489,
-  "count": 22,
+  "updated": 1797987666.165528,
+  "count": 20,
   "valuations": {
     "SLBT": {
       "ticker": "SLBT",
-      "computed_at": 1797962109.6284084,
+      "computed_at": 1797987630.6466656,
       "source": "cache",
       "cheapness": 1.0,
       "factors": {
         "value_score": 1.0
       },
       "intrinsic_value": null,
-      "market_price": 0.225,
+      "market_price": 0.25,
       "margin_of_safety": null,
       "peer_pct": {
         "pe": null,
@@ -31,180 +31,13 @@
       },
       "my_metrics": {
         "pe": null,
-        "ev_ebitda": 0.9,
-        "ev_rev": -0.63
-      }
-    },
-    "UBCP": {
-      "ticker": "UBCP",
-      "computed_at": 1797962106.4483132,
-      "source": "cache",
-      "cheapness": 0.505,
-      "factors": {
-        "value_score": 0.98,
-        "comps_percentile": 0.267
-      },
-      "intrinsic_value": null,
-      "market_price": 15.2999,
-      "margin_of_safety": null,
-      "peer_pct": {
-        "pe": 0.8,
-        "ev_ebitda": null,
-        "ev_rev": 0.667
-      },
-      "confidence": "medium",
-      "notes": [
-        "dcf-skipped: latest FCF not positive (lite DCF can't price money-losers)"
-      ],
-      "assumptions": {
-        "horizon_yrs": 5,
-        "terminal_g": 0.025,
-        "erp": 0.05,
-        "tax_rate": 0.21,
-        "equity_weight": 0.7
-      },
-      "my_metrics": {
-        "pe": 11.86,
-        "ev_ebitda": null,
-        "ev_rev": 4.12
-      }
-    },
-    "LDOS": {
-      "ticker": "LDOS",
-      "computed_at": 1797962118.9425197,
-      "source": "cache",
-      "cheapness": 0.916,
-      "factors": {
-        "value_score": 0.803,
-        "comps_percentile": 0.889,
-        "dcf_margin": 1.0
-      },
-      "intrinsic_value": 281.7,
-      "market_price": 138.88,
-      "margin_of_safety": 1.028,
-      "peer_pct": {
-        "pe": 0.0,
-        "ev_ebitda": 0.0,
-        "ev_rev": 0.333
-      },
-      "confidence": "high",
-      "notes": [
-        "dcf-beta: raw beta=0.571 out of [0.7,2.5] \u2192 clamped/defaulted",
-        "dcf: wacc=7.62%, g0=12.00%\u2192termg, terminal_g=2.50%, beta=0.70, net_debt=$5.9B"
-      ],
-      "assumptions": {
-        "horizon_yrs": 5,
-        "terminal_g": 0.025,
-        "erp": 0.05,
-        "tax_rate": 0.21,
-        "equity_weight": 0.7
-      },
-      "my_metrics": {
-        "pe": 12.41,
-        "ev_ebitda": 9.53,
-        "ev_rev": 1.29
-      }
-    },
-    "BAH": {
-      "ticker": "BAH",
-      "computed_at": 1797962116.7712097,
-      "source": "cache",
-      "cheapness": 0.816,
-      "factors": {
-        "value_score": 0.459,
-        "comps_percentile": 0.811,
-        "dcf_margin": 1.0
-      },
-      "intrinsic_value": 161.98,
-      "market_price": 107.255,
-      "margin_of_safety": 0.51,
-      "peer_pct": {
-        "pe": 0.2,
-        "ev_ebitda": 0.2,
-        "ev_rev": 0.167
-      },
-      "confidence": "high",
-      "notes": [
-        "dcf-beta: raw beta=0.285 out of [0.7,2.5] \u2192 clamped/defaulted",
-        "dcf: wacc=7.62%, g0=12.00%\u2192termg, terminal_g=2.50%, beta=0.70, net_debt=$4.4B"
-      ],
-      "assumptions": {
-        "horizon_yrs": 5,
-        "terminal_g": 0.025,
-        "erp": 0.05,
-        "tax_rate": 0.21,
-        "equity_weight": 0.7
-      },
-      "my_metrics": {
-        "pe": 16.65,
-        "ev_ebitda": 13.94,
-        "ev_rev": 1.56
-      }
-    },
-    "NONE": {
-      "ticker": "NONE",
-      "computed_at": 1797962108.5893924,
-      "source": "cache",
-      "cheapness": null,
-      "factors": {},
-      "intrinsic_value": null,
-      "market_price": null,
-      "margin_of_safety": null,
-      "peer_pct": {},
-      "confidence": "low",
-      "notes": [
-        "dcf-skipped: <3y FCF history"
-      ],
-      "assumptions": {
-        "horizon_yrs": 5,
-        "terminal_g": 0.025,
-        "erp": 0.05,
-        "tax_rate": 0.21,
-        "equity_weight": 0.7
-      },
-      "my_metrics": {
-        "pe": null,
-        "ev_ebitda": null,
-        "ev_rev": null
-      }
-    },
-    "BA": {
-      "ticker": "BA",
-      "computed_at": 1797962111.6016846,
-      "source": "cache",
-      "cheapness": 0.598,
-      "factors": {
-        "value_score": 0.46,
-        "comps_percentile": 0.667
-      },
-      "intrinsic_value": null,
-      "market_price": 160.77,
-      "margin_of_safety": null,
-      "peer_pct": {
-        "pe": 0.0,
-        "ev_ebitda": 1.0,
-        "ev_rev": 0.0
-      },
-      "confidence": "medium",
-      "notes": [
-        "dcf-skipped: latest FCF not positive (lite DCF can't price money-losers)"
-      ],
-      "assumptions": {
-        "horizon_yrs": 5,
-        "terminal_g": 0.025,
-        "erp": 0.05,
-        "tax_rate": 0.21,
-        "equity_weight": 0.7
-      },
-      "my_metrics": {
-        "pe": 16.59,
-        "ev_ebitda": 77.31,
-        "ev_rev": 1.64
+        "ev_ebitda": 0.94,
+        "ev_rev": -0.66
       }
     },
     "DDC": {
       "ticker": "DDC",
-      "computed_at": 1797962127.4144673,
+      "computed_at": 1797987632.6405213,
       "source": "cache",
       "cheapness": 0.778,
       "factors": {
@@ -212,7 +45,7 @@
         "comps_percentile": 0.667
       },
       "intrinsic_value": null,
-      "market_price": 0.8801,
+      "market_price": 0.6529,
       "margin_of_safety": null,
       "peer_pct": {
         "pe": null,
@@ -232,103 +65,29 @@
       },
       "my_metrics": {
         "pe": null,
-        "ev_ebitda": -1.91,
-        "ev_rev": 0.45
+        "ev_ebitda": -1.87,
+        "ev_rev": 0.44
       }
     },
-    "PSN": {
-      "ticker": "PSN",
-      "computed_at": 1797962125.4260385,
+    "NTIP": {
+      "ticker": "NTIP",
+      "computed_at": 1797987662.2883325,
       "source": "cache",
-      "cheapness": 0.748,
+      "cheapness": 1.0,
       "factors": {
-        "value_score": 0.415,
-        "comps_percentile": 0.667,
-        "dcf_margin": 0.996
+        "value_score": 1.0
       },
-      "intrinsic_value": 84.66,
-      "market_price": 56.5848,
-      "margin_of_safety": 0.496,
+      "intrinsic_value": null,
+      "market_price": 1.53,
+      "margin_of_safety": null,
       "peer_pct": {
-        "pe": 0.4,
-        "ev_ebitda": 0.6,
-        "ev_rev": 0.0
-      },
-      "confidence": "high",
-      "notes": [
-        "dcf-beta: raw beta=0.653 out of [0.7,2.5] \u2192 clamped/defaulted",
-        "dcf: wacc=7.62%, g0=12.00%\u2192termg, terminal_g=2.50%, beta=0.70, net_debt=$1.2B"
-      ],
-      "assumptions": {
-        "horizon_yrs": 5,
-        "terminal_g": 0.025,
-        "erp": 0.05,
-        "tax_rate": 0.21,
-        "equity_weight": 0.7
-      },
-      "my_metrics": {
-        "pe": 40.13,
-        "ev_ebitda": 15.63,
-        "ev_rev": 1.17
-      }
-    },
-    "ACN": {
-      "ticker": "ACN",
-      "computed_at": 1797962121.5543966,
-      "source": "cache",
-      "cheapness": 0.649,
-      "factors": {
-        "value_score": 0.69,
-        "comps_percentile": 0.278,
-        "dcf_margin": 1.0
-      },
-      "intrinsic_value": 368.45,
-      "market_price": 222.16,
-      "margin_of_safety": 0.658,
-      "peer_pct": {
-        "pe": 0.5,
-        "ev_ebitda": 0.833,
-        "ev_rev": 0.833
-      },
-      "confidence": "high",
-      "notes": [
-        "dcf: wacc=8.73%, g0=9.62%\u2192termg, terminal_g=2.50%, beta=1.02, net_debt=$7.1B"
-      ],
-      "assumptions": {
-        "horizon_yrs": 5,
-        "terminal_g": 0.025,
-        "erp": 0.05,
-        "tax_rate": 0.21,
-        "equity_weight": 0.7
-      },
-      "my_metrics": {
-        "pe": 15.78,
-        "ev_ebitda": 10.14,
-        "ev_rev": 1.84
-      }
-    },
-    "SFDL": {
-      "ticker": "SFDL",
-      "computed_at": 1797962135.6175206,
-      "source": "cache",
-      "cheapness": 0.733,
-      "factors": {
-        "value_score": 1.0,
-        "comps_percentile": 0.333,
-        "dcf_margin": 1.0
-      },
-      "intrinsic_value": 97.61,
-      "market_price": 48.83,
-      "margin_of_safety": 0.999,
-      "peer_pct": {
-        "pe": 0.833,
+        "pe": null,
         "ev_ebitda": null,
-        "ev_rev": 0.5
+        "ev_rev": null
       },
-      "confidence": "high",
+      "confidence": "low",
       "notes": [
-        "dcf-beta: raw beta=0.411 out of [0.7,2.5] \u2192 clamped/defaulted",
-        "dcf: wacc=7.62%, g0=12.00%\u2192termg, terminal_g=2.50%, beta=0.70, net_debt=$-0.1B"
+        "dcf-skipped: latest FCF not positive (lite DCF can't price money-losers)"
       ],
       "assumptions": {
         "horizon_yrs": 5,
@@ -338,58 +97,22 @@
         "equity_weight": 0.7
       },
       "my_metrics": {
-        "pe": 10.68,
-        "ev_ebitda": null,
-        "ev_rev": 2.41
-      }
-    },
-    "LHX": {
-      "ticker": "LHX",
-      "computed_at": 1797962137.3368335,
-      "source": "cache",
-      "cheapness": 0.675,
-      "factors": {
-        "value_score": 0.627,
-        "comps_percentile": 0.722,
-        "dcf_margin": 0.651
-      },
-      "intrinsic_value": 314.39,
-      "market_price": 273.11,
-      "margin_of_safety": 0.151,
-      "peer_pct": {
-        "pe": 0.333,
-        "ev_ebitda": 0.167,
-        "ev_rev": 0.333
-      },
-      "confidence": "high",
-      "notes": [
-        "dcf-beta: raw beta=0.464 out of [0.7,2.5] \u2192 clamped/defaulted",
-        "dcf: wacc=7.62%, g0=12.00%\u2192termg, terminal_g=2.50%, beta=0.70, net_debt=$8.0B"
-      ],
-      "assumptions": {
-        "horizon_yrs": 5,
-        "terminal_g": 0.025,
-        "erp": 0.05,
-        "tax_rate": 0.21,
-        "equity_weight": 0.7
-      },
-      "my_metrics": {
-        "pe": 25.43,
-        "ev_ebitda": 14.3,
-        "ev_rev": 2.6
+        "pe": null,
+        "ev_ebitda": -0.79,
+        "ev_rev": null
       }
     },
     "ORCL": {
       "ticker": "ORCL",
-      "computed_at": 1797962129.485507,
+      "computed_at": 1797987634.4391448,
       "source": "cache",
-      "cheapness": 0.615,
+      "cheapness": 0.611,
       "factors": {
-        "value_score": 0.511,
+        "value_score": 0.498,
         "comps_percentile": 0.667
       },
       "intrinsic_value": null,
-      "market_price": 116.5719,
+      "market_price": 118.06,
       "margin_of_safety": null,
       "peer_pct": {
         "pe": 0.2,
@@ -408,24 +131,59 @@
         "equity_weight": 0.7
       },
       "my_metrics": {
-        "pe": 19.89,
-        "ev_ebitda": 13.58,
-        "ev_rev": 6.92
+        "pe": 20.15,
+        "ev_ebitda": 13.35,
+        "ev_rev": 6.8
+      }
+    },
+    "ACN": {
+      "ticker": "ACN",
+      "computed_at": 1797987639.721847,
+      "source": "cache",
+      "cheapness": 0.651,
+      "factors": {
+        "value_score": 0.698,
+        "comps_percentile": 0.278,
+        "dcf_margin": 1.0
+      },
+      "intrinsic_value": 368.45,
+      "market_price": 223.75,
+      "margin_of_safety": 0.647,
+      "peer_pct": {
+        "pe": 0.5,
+        "ev_ebitda": 0.833,
+        "ev_rev": 0.833
+      },
+      "confidence": "high",
+      "notes": [
+        "dcf: wacc=8.73%, g0=9.62%\u2192termg, terminal_g=2.50%, beta=1.02, net_debt=$7.1B"
+      ],
+      "assumptions": {
+        "horizon_yrs": 5,
+        "terminal_g": 0.025,
+        "erp": 0.05,
+        "tax_rate": 0.21,
+        "equity_weight": 0.7
+      },
+      "my_metrics": {
+        "pe": 15.3,
+        "ev_ebitda": 10.36,
+        "ev_rev": 1.88
       }
     },
     "SAIC": {
       "ticker": "SAIC",
-      "computed_at": 1797962146.9597137,
+      "computed_at": 1797987643.4950933,
       "source": "cache",
-      "cheapness": 0.736,
+      "cheapness": 0.734,
       "factors": {
-        "value_score": 0.68,
+        "value_score": 0.67,
         "comps_percentile": 0.5,
         "dcf_margin": 1.0
       },
       "intrinsic_value": 249.74,
-      "market_price": 148.85,
-      "margin_of_safety": 0.678,
+      "market_price": 150.65,
+      "margin_of_safety": 0.658,
       "peer_pct": {
         "pe": 0.333,
         "ev_ebitda": 0.5,
@@ -444,14 +202,14 @@
         "equity_weight": 0.7
       },
       "my_metrics": {
-        "pe": 16.27,
-        "ev_ebitda": 11.12,
+        "pe": 16.46,
+        "ev_ebitda": 11.14,
         "ev_rev": 1.18
       }
     },
     "TAL": {
       "ticker": "TAL",
-      "computed_at": 1797962133.890753,
+      "computed_at": 1797987636.1445692,
       "source": "cache",
       "cheapness": 0.555,
       "factors": {
@@ -459,7 +217,7 @@
         "comps_percentile": 0.333
       },
       "intrinsic_value": null,
-      "market_price": 10.175,
+      "market_price": 10.12,
       "margin_of_safety": null,
       "peer_pct": {
         "pe": null,
@@ -469,7 +227,7 @@
       "confidence": "medium",
       "notes": [
         "dcf-beta: raw beta=0.252 out of [0.7,2.5] \u2192 clamped/defaulted",
-        "dcf-unreliable: |margin|=+260% implausible (likely small/illiquid/cyclical FCF) \u2192 intrinsic suppressed & factor dropped; name leans on value_score"
+        "dcf-unreliable: |margin|=+262% implausible (likely small/illiquid/cyclical FCF) \u2192 intrinsic suppressed & factor dropped; name leans on value_score"
       ],
       "assumptions": {
         "horizon_yrs": 5,
@@ -479,28 +237,202 @@
         "equity_weight": 0.7
       },
       "my_metrics": {
-        "pe": 7.48,
-        "ev_ebitda": 5.05,
-        "ev_rev": 0.95
+        "pe": 7.73,
+        "ev_ebitda": 5.18,
+        "ev_rev": 0.98
+      }
+    },
+    "BAH": {
+      "ticker": "BAH",
+      "computed_at": 1797987660.5699563,
+      "source": "cache",
+      "cheapness": 0.816,
+      "factors": {
+        "value_score": 0.457,
+        "comps_percentile": 0.811,
+        "dcf_margin": 1.0
+      },
+      "intrinsic_value": 161.98,
+      "market_price": 107.76,
+      "margin_of_safety": 0.503,
+      "peer_pct": {
+        "pe": 0.2,
+        "ev_ebitda": 0.2,
+        "ev_rev": 0.167
+      },
+      "confidence": "high",
+      "notes": [
+        "dcf-beta: raw beta=0.285 out of [0.7,2.5] \u2192 clamped/defaulted",
+        "dcf: wacc=7.62%, g0=12.00%\u2192termg, terminal_g=2.50%, beta=0.70, net_debt=$4.4B"
+      ],
+      "assumptions": {
+        "horizon_yrs": 5,
+        "terminal_g": 0.025,
+        "erp": 0.05,
+        "tax_rate": 0.21,
+        "equity_weight": 0.7
+      },
+      "my_metrics": {
+        "pe": 16.73,
+        "ev_ebitda": 13.98,
+        "ev_rev": 1.56
+      }
+    },
+    "VG": {
+      "ticker": "VG",
+      "computed_at": 1797987655.748103,
+      "source": "cache",
+      "cheapness": 0.699,
+      "factors": {
+        "value_score": 0.874,
+        "comps_percentile": 0.611
+      },
+      "intrinsic_value": null,
+      "market_price": 11.56,
+      "margin_of_safety": null,
+      "peer_pct": {
+        "pe": 0.167,
+        "ev_ebitda": 0.5,
+        "ev_rev": 0.5
+      },
+      "confidence": "medium",
+      "notes": [
+        "dcf-skipped: latest FCF not positive (lite DCF can't price money-losers)"
+      ],
+      "assumptions": {
+        "horizon_yrs": 5,
+        "terminal_g": 0.025,
+        "erp": 0.05,
+        "tax_rate": 0.21,
+        "equity_weight": 0.7
+      },
+      "my_metrics": {
+        "pe": 5.58,
+        "ev_ebitda": 8.95,
+        "ev_rev": 4.08
+      }
+    },
+    "AEP": {
+      "ticker": "AEP",
+      "computed_at": 1797987648.8650038,
+      "source": "cache",
+      "cheapness": 0.638,
+      "factors": {
+        "value_score": 0.801,
+        "comps_percentile": 0.556
+      },
+      "intrinsic_value": null,
+      "market_price": 124.81,
+      "margin_of_safety": null,
+      "peer_pct": {
+        "pe": 0.5,
+        "ev_ebitda": 0.5,
+        "ev_rev": 0.333
+      },
+      "confidence": "medium",
+      "notes": [
+        "dcf-skipped: latest FCF not positive (lite DCF can't price money-losers)"
+      ],
+      "assumptions": {
+        "horizon_yrs": 5,
+        "terminal_g": 0.025,
+        "erp": 0.05,
+        "tax_rate": 0.21,
+        "equity_weight": 0.7
+      },
+      "my_metrics": {
+        "pe": 20.39,
+        "ev_ebitda": 13.08,
+        "ev_rev": 5.24
+      }
+    },
+    "III": {
+      "ticker": "III",
+      "computed_at": 1797987647.063263,
+      "source": "cache",
+      "cheapness": 0.611,
+      "factors": {
+        "value_score": 0.553,
+        "comps_percentile": 0.25,
+        "dcf_margin": 1.0
+      },
+      "intrinsic_value": 9.6,
+      "market_price": 6.33,
+      "margin_of_safety": 0.517,
+      "peer_pct": {
+        "pe": null,
+        "ev_ebitda": 1.0,
+        "ev_rev": 0.5
+      },
+      "confidence": "high",
+      "notes": [
+        "dcf: wacc=8.87%, g0=12.00%\u2192termg, terminal_g=2.50%, beta=1.06, net_debt=$0.0B"
+      ],
+      "assumptions": {
+        "horizon_yrs": 5,
+        "terminal_g": 0.025,
+        "erp": 0.05,
+        "tax_rate": 0.21,
+        "equity_weight": 0.7
+      },
+      "my_metrics": {
+        "pe": 25.32,
+        "ev_ebitda": 12.75,
+        "ev_rev": 1.35
+      }
+    },
+    "DELL": {
+      "ticker": "DELL",
+      "computed_at": 1797987664.0499346,
+      "source": "cache",
+      "cheapness": 0.638,
+      "factors": {
+        "value_score": 1.0,
+        "comps_percentile": 0.556,
+        "dcf_margin": 0.54
+      },
+      "intrinsic_value": 362.84,
+      "market_price": 348.72,
+      "margin_of_safety": 0.04,
+      "peer_pct": {
+        "pe": 0.333,
+        "ev_ebitda": 0.5,
+        "ev_rev": 0.5
+      },
+      "confidence": "high",
+      "notes": [
+        "dcf: wacc=10.45%, g0=12.00%\u2192termg, terminal_g=2.50%, beta=1.51, net_debt=$25.0B"
+      ],
+      "assumptions": {
+        "horizon_yrs": 5,
+        "terminal_g": 0.025,
+        "erp": 0.05,
+        "tax_rate": 0.21,
+        "equity_weight": 0.7
+      },
+      "my_metrics": {
+        "pe": 14.52,
+        "ev_ebitda": 10.52,
+        "ev_rev": 1.35
       }
     },
     "LRCX": {
       "ticker": "LRCX",
-      "computed_at": 1797962113.9745893,
+      "computed_at": 1797987637.83347,
       "source": "cache",
-      "cheapness": 0.288,
+      "cheapness": 0.308,
       "factors": {
-        "value_score": 0.217,
-        "comps_percentile": 0.611,
+        "value_score": 0.204,
+        "comps_percentile": 0.667,
         "dcf_margin": 0.0
       },
       "intrinsic_value": 44.02,
-      "market_price": 176.605,
-      "margin_of_safety": -0.751,
+      "market_price": 180.08,
+      "margin_of_safety": -0.756,
       "peer_pct": {
         "pe": 0.333,
         "ev_ebitda": 0.333,
-        "ev_rev": 0.5
+        "ev_rev": 0.333
       },
       "confidence": "high",
       "notes": [
@@ -514,32 +446,32 @@
         "equity_weight": 0.7
       },
       "my_metrics": {
-        "pe": 26.32,
-        "ev_ebitda": 23.23,
-        "ev_rev": 9.0
+        "pe": 26.84,
+        "ev_ebitda": 21.87,
+        "ev_rev": 8.47
       }
     },
-    "CRH": {
-      "ticker": "CRH",
-      "computed_at": 1797962144.7138312,
+    "NVMI": {
+      "ticker": "NVMI",
+      "computed_at": 1797987645.123894,
       "source": "cache",
-      "cheapness": 0.509,
+      "cheapness": 0.336,
       "factors": {
-        "value_score": 0.88,
-        "comps_percentile": 0.678,
-        "dcf_margin": 0.154
+        "value_score": 0.06,
+        "comps_percentile": 0.811,
+        "dcf_margin": 0.0
       },
-      "intrinsic_value": 56.47,
-      "market_price": 86.355,
-      "margin_of_safety": -0.346,
+      "intrinsic_value": 103.04,
+      "market_price": 287.14,
+      "margin_of_safety": -0.641,
       "peer_pct": {
-        "pe": 0.167,
-        "ev_ebitda": 0.4,
-        "ev_rev": 0.4
+        "pe": 0.2,
+        "ev_ebitda": 0.2,
+        "ev_rev": 0.167
       },
       "confidence": "high",
       "notes": [
-        "dcf: wacc=9.32%, g0=12.00%\u2192termg, terminal_g=2.50%, beta=1.19, net_debt=$16.5B"
+        "dcf: wacc=11.65%, g0=12.00%\u2192termg, terminal_g=2.50%, beta=1.85, net_debt=$-0.3B"
       ],
       "assumptions": {
         "horizon_yrs": 5,
@@ -549,24 +481,93 @@
         "equity_weight": 0.7
       },
       "my_metrics": {
-        "pe": 16.26,
-        "ev_ebitda": 9.77,
-        "ev_rev": 1.95
+        "pe": 32.59,
+        "ev_ebitda": 27.22,
+        "ev_rev": 8.86
+      }
+    },
+    "LUMN": {
+      "ticker": "LUMN",
+      "computed_at": 1797987641.5323882,
+      "source": "cache",
+      "cheapness": 0.25,
+      "factors": {
+        "comps_percentile": 0.25
+      },
+      "intrinsic_value": null,
+      "market_price": 5.315,
+      "margin_of_safety": null,
+      "peer_pct": {
+        "pe": null,
+        "ev_ebitda": 0.75,
+        "ev_rev": 0.75
+      },
+      "confidence": "low",
+      "notes": [
+        "dcf-unreliable: |margin|=-268% implausible (likely small/illiquid/cyclical FCF) \u2192 intrinsic suppressed & factor dropped; name leans on value_score"
+      ],
+      "assumptions": {
+        "horizon_yrs": 5,
+        "terminal_g": 0.025,
+        "erp": 0.05,
+        "tax_rate": 0.21,
+        "equity_weight": 0.7
+      },
+      "my_metrics": {
+        "pe": null,
+        "ev_ebitda": 8.19,
+        "ev_rev": 1.57
+      }
+    },
+    "FCN": {
+      "ticker": "FCN",
+      "computed_at": 1797987652.4127288,
+      "source": "cache",
+      "cheapness": 0.241,
+      "factors": {
+        "value_score": 0.426,
+        "comps_percentile": 0.389,
+        "dcf_margin": 0.0
+      },
+      "intrinsic_value": 49.1,
+      "market_price": 206.51,
+      "margin_of_safety": -0.762,
+      "peer_pct": {
+        "pe": 0.833,
+        "ev_ebitda": 0.833,
+        "ev_rev": 0.167
+      },
+      "confidence": "high",
+      "notes": [
+        "dcf-beta: raw beta=-0.198 out of [0.7,2.5] \u2192 clamped/defaulted",
+        "dcf: wacc=7.62%, g0=12.00%\u2192termg, terminal_g=2.50%, beta=0.70, net_debt=$1.0B"
+      ],
+      "assumptions": {
+        "horizon_yrs": 5,
+        "terminal_g": 0.025,
+        "erp": 0.05,
+        "tax_rate": 0.21,
+        "equity_weight": 0.7
+      },
+      "my_metrics": {
+        "pe": 26.11,
+        "ev_ebitda": 14.08,
+        "ev_rev": 1.63
       }
     },
     "CACI": {
       "ticker": "CACI",
-      "computed_at": 1797962120.6612003,
+      "computed_at": 1797987659.3990982,
       "source": "cache",
       "cheapness": 0.266,
       "factors": {
-        "value_score": 0.422,
+        "value_score": 0.438,
         "comps_percentile": 0.056,
-        "dcf_margin": 0.398
+        "dcf_margin": 0.391
       },
       "intrinsic_value": 645.76,
-      "market_price": 719.155,
-      "margin_of_safety": -0.102,
+      "market_price": 724.48,
+      "margin_of_safety": -0.109,
       "peer_pct": {
         "pe": 0.833,
         "ev_ebitda": 1.0,
@@ -585,131 +586,24 @@
         "equity_weight": 0.7
       },
       "my_metrics": {
-        "pe": 29.52,
-        "ev_ebitda": 16.91,
-        "ev_rev": 2.17
-      }
-    },
-    "ROAD": {
-      "ticker": "ROAD",
-      "computed_at": 1797962131.720153,
-      "source": "cache",
-      "cheapness": 0.305,
-      "factors": {
-        "value_score": 0.402,
-        "comps_percentile": 0.561,
-        "dcf_margin": 0.0
-      },
-      "intrinsic_value": 27.19,
-      "market_price": 73.18,
-      "margin_of_safety": -0.628,
-      "peer_pct": {
-        "pe": 0.25,
-        "ev_ebitda": 0.4,
-        "ev_rev": 0.667
-      },
-      "confidence": "high",
-      "notes": [
-        "dcf: wacc=8.61%, g0=12.00%\u2192termg, terminal_g=2.50%, beta=0.98, net_debt=$1.9B"
-      ],
-      "assumptions": {
-        "horizon_yrs": 5,
-        "terminal_g": 0.025,
-        "erp": 0.05,
-        "tax_rate": 0.21,
-        "equity_weight": 0.7
-      },
-      "my_metrics": {
-        "pe": 29.04,
-        "ev_ebitda": 12.62,
-        "ev_rev": 1.67
-      }
-    },
-    "APD": {
-      "ticker": "APD",
-      "computed_at": 1797962138.7983365,
-      "source": "cache",
-      "cheapness": 0.254,
-      "factors": {
-        "value_score": 0.158,
-        "comps_percentile": 0.556,
-        "dcf_margin": 0.0
-      },
-      "intrinsic_value": -36.48,
-      "market_price": 293.545,
-      "margin_of_safety": -1.124,
-      "peer_pct": {
-        "pe": 1.0,
-        "ev_ebitda": 0.0,
-        "ev_rev": 0.333
-      },
-      "confidence": "high",
-      "notes": [
-        "dcf-growth: no clean YoY samples, used 0%",
-        "dcf-beta: raw beta=0.66 out of [0.7,2.5] \u2192 clamped/defaulted",
-        "dcf: wacc=7.62%, g0=0.00%\u2192termg, terminal_g=2.50%, beta=0.70, net_debt=$17.1B"
-      ],
-      "assumptions": {
-        "horizon_yrs": 5,
-        "terminal_g": 0.025,
-        "erp": 0.05,
-        "tax_rate": 0.21,
-        "equity_weight": 0.7
-      },
-      "my_metrics": {
-        "pe": 122.82,
-        "ev_ebitda": 18.11,
-        "ev_rev": 6.53
-      }
-    },
-    "AEIS": {
-      "ticker": "AEIS",
-      "computed_at": 1797962140.1953866,
-      "source": "cache",
-      "cheapness": 0.252,
-      "factors": {
-        "value_score": 0.147,
-        "comps_percentile": 0.556,
-        "dcf_margin": 0.0
-      },
-      "intrinsic_value": 53.61,
-      "market_price": 218.77,
-      "margin_of_safety": -0.755,
-      "peer_pct": {
-        "pe": 0.333,
-        "ev_ebitda": 0.5,
-        "ev_rev": 0.5
-      },
-      "confidence": "high",
-      "notes": [
-        "dcf: wacc=9.95%, g0=12.00%\u2192termg, terminal_g=2.50%, beta=1.36, net_debt=$-0.0B"
-      ],
-      "assumptions": {
-        "horizon_yrs": 5,
-        "terminal_g": 0.025,
-        "erp": 0.05,
-        "tax_rate": 0.21,
-        "equity_weight": 0.7
-      },
-      "my_metrics": {
-        "pe": 31.34,
-        "ev_ebitda": 21.0,
-        "ev_rev": 4.11
+        "pe": 28.76,
+        "ev_ebitda": 16.89,
+        "ev_rev": 2.16
       }
     },
     "MDA": {
       "ticker": "MDA",
-      "computed_at": 1797962123.3175967,
+      "computed_at": 1797987650.56202,
       "source": "cache",
-      "cheapness": 0.143,
+      "cheapness": 0.137,
       "factors": {
-        "value_score": 0.402,
+        "value_score": 0.396,
         "comps_percentile": 0.0,
-        "dcf_margin": 0.157
+        "dcf_margin": 0.144
       },
       "intrinsic_value": 21.0,
-      "market_price": 31.95,
-      "margin_of_safety": -0.343,
+      "market_price": 32.59,
+      "margin_of_safety": -0.356,
       "peer_pct": {
         "pe": 1.0,
         "ev_ebitda": null,
@@ -728,30 +622,63 @@
         "equity_weight": 0.7
       },
       "my_metrics": {
-        "pe": 57.05,
-        "ev_ebitda": 21.36,
-        "ev_rev": 2.17
+        "pe": 57.18,
+        "ev_ebitda": 20.55,
+        "ev_rev": 2.09
       }
     },
-    "LUMN": {
-      "ticker": "LUMN",
-      "computed_at": 1797962142.1504292,
+    "BDCI": {
+      "ticker": "BDCI",
+      "computed_at": 1797987653.9353342,
       "source": "cache",
-      "cheapness": 0.25,
+      "cheapness": 0.0,
       "factors": {
-        "comps_percentile": 0.25
+        "value_score": 0.0
       },
       "intrinsic_value": null,
-      "market_price": 5.17,
+      "market_price": 10.25,
       "margin_of_safety": null,
       "peer_pct": {
         "pe": null,
-        "ev_ebitda": 0.75,
-        "ev_rev": 0.75
+        "ev_ebitda": null,
+        "ev_rev": null
       },
       "confidence": "low",
       "notes": [
-        "dcf-unreliable: |margin|=-273% implausible (likely small/illiquid/cyclical FCF) \u2192 intrinsic suppressed & factor dropped; name leans on value_score"
+        "dcf-skipped: <3y FCF history"
+      ],
+      "assumptions": {
+        "horizon_yrs": 5,
+        "terminal_g": 0.025,
+        "erp": 0.05,
+        "tax_rate": 0.21,
+        "equity_weight": 0.7
+      },
+      "my_metrics": {
+        "pe": 46.59,
+        "ev_ebitda": null,
+        "ev_rev": null
+      }
+    },
+    "MBX": {
+      "ticker": "MBX",
+      "computed_at": 1797987657.6055067,
+      "source": "cache",
+      "cheapness": 0.0,
+      "factors": {
+        "value_score": 0.0
+      },
+      "intrinsic_value": null,
+      "market_price": 71.16,
+      "margin_of_safety": null,
+      "peer_pct": {
+        "pe": null,
+        "ev_ebitda": null,
+        "ev_rev": null
+      },
+      "confidence": "low",
+      "notes": [
+        "dcf-skipped: latest FCF not positive (lite DCF can't price money-losers)"
       ],
       "assumptions": {
         "horizon_yrs": 5,
@@ -762,16 +689,16 @@
       },
       "my_metrics": {
         "pe": null,
-        "ev_ebitda": 8.17,
-        "ev_rev": 1.57
+        "ev_ebitda": -19.1,
+        "ev_rev": null
       }
     }
   },
   "reports": {
     "SLBT": "reports/SLBT_research.xlsx",
-    "UBCP": "reports/UBCP_research.xlsx",
-    "LDOS": "reports/LDOS_research.xlsx",
-    "BAH": "reports/BAH_research.xlsx",
-    "NONE": "reports/NONE_research.xlsx"
+    "DDC": "reports/DDC_research.xlsx",
+    "NTIP": "reports/NTIP_research.xlsx",
+    "ORCL": "reports/ORCL_research.xlsx",
+    "ACN": "reports/ACN_research.xlsx"
   }
 }
